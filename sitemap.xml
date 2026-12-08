@@ -191,14 +191,6 @@
     <lastmod>2020-03-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://secpriv.lbl.gov/slides/</loc>
-    <lastmod>2019-02-05T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/slides/example/</loc>
-    <lastmod>2019-02-05T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://secpriv.lbl.gov/research/ceds/</loc>
     <lastmod>2019-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -245,14 +237,6 @@
   </url><url>
     <loc>https://secpriv.lbl.gov/project/ijc3-cyber-rd/</loc>
     <lastmod>2017-03-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/events/example/</loc>
-    <lastmod>2017-01-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/events/</loc>
-    <lastmod>2017-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://secpriv.lbl.gov/project/ascr-hpc-cybersecurity-codesign/</loc>
@@ -307,34 +291,6 @@
     <lastmod>2013-09-04T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://secpriv.lbl.gov/publication-type/1/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/publication/example/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/authors/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/authors/me/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/publication_types/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/publication/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/authors/robert-ford/</loc>
-    <lastmod>2013-07-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://secpriv.lbl.gov/project/ceds-cps-security/</loc>
     <lastmod>2012-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -379,6 +335,9 @@
     <lastmod>1999-09-30T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>https://secpriv.lbl.gov/authors/</loc>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://secpriv.lbl.gov/categories/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -386,6 +345,9 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://secpriv.lbl.gov/post/</loc>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://secpriv.lbl.gov/publication_types/</loc>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
