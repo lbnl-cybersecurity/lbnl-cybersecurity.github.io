@@ -5,32 +5,12 @@
     <link>https://secpriv.lbl.gov/</link>
       <atom:link href="https://secpriv.lbl.gov/index.xml" rel="self" type="application/rss+xml" />
     <description>Berkeley Lab Cybersecurity R&amp;D</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><copyright>© 2018-2026</copyright><lastBuildDate>Sat, 01 Jun 2030 13:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><copyright>© 2018-2026</copyright><lastBuildDate>Thu, 01 Oct 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://secpriv.lbl.gov/media/icon_hu_6b53e64ac7bcb2a0.png</url>
       <title>Berkeley Lab Cybersecurity R&amp;D</title>
       <link>https://secpriv.lbl.gov/</link>
     </image>
-    
-    <item>
-      <title>Example Talk</title>
-      <link>https://secpriv.lbl.gov/events.backup/example/</link>
-      <pubDate>Sat, 01 Jun 2030 13:00:00 +0000</pubDate>
-      <guid>https://secpriv.lbl.gov/events.backup/example/</guid>
-      <description>&lt;div class=&#34;alert alert-note&#34;&gt;
-  &lt;div&gt;
-    Click on the &lt;strong&gt;Slides&lt;/strong&gt; button above to view the built-in slides feature.
-  &lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;Slides can be added in a few ways:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Create&lt;/strong&gt; slides using Wowchemy&amp;rsquo;s &lt;a href=&#34;https://wowchemy.com/docs/managing-content/#create-slides&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;Slides&lt;/em&gt;&lt;/a&gt; feature and link using &lt;code&gt;slides&lt;/code&gt; parameter in the front matter of the talk file&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Upload&lt;/strong&gt; an existing slide deck to &lt;code&gt;static/&lt;/code&gt; and link using &lt;code&gt;url_slides&lt;/code&gt; parameter in the front matter of the talk file&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Embed&lt;/strong&gt; your slides (e.g. Google Slides) or presentation video on this page using &lt;a href=&#34;https://wowchemy.com/docs/writing-markdown-latex/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;shortcodes&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Further event details, including &lt;a href=&#34;https://wowchemy.com/docs/writing-markdown-latex/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;page elements&lt;/a&gt; such as image galleries, can be added to the body of this page.&lt;/p&gt;
-</description>
-    </item>
     
     <item>
       <title>Collaborative Learning with Obfuscation Assurances for grid Knowledge (CLOAK)</title>
@@ -287,6 +267,7 @@
 &lt;p&gt;Andrew Campbell, Anna Scaglione, and Sean Peisert, &amp;ldquo;Decentralized Differentially Private Power Method&amp;rdquo; (poster), &lt;a href=&#34;https://tpdp.journalprivacyconfidentiality.org/2025/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Theory and Practice of Differential Privacy&lt;/a&gt;, Mountain View, CA, June 2-3, 2025.&lt;/p&gt;
 &lt;p&gt;Sean Peisert, “LBNL Electric Grid Cybersecurity Research and Trustworthy Scientific Cyberinfrastructure,” &lt;a href=&#34;https://www.nitrd.gov/coordination-areas/csia/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Networking and Information Technology Research and Development (NITRD) Cyber Security and Information Assurance (CSIA) Interagency Working Group (IWG)&lt;/a&gt; Meeting, May 23, 2024.&lt;/p&gt;
 &lt;h3 id=&#34;publications-resulting-from-this-project&#34;&gt;Publications resulting from this project:&lt;/h3&gt;
+&lt;p&gt;Hang Liu, Anna Scaglione, and Sean Peisert, &amp;ldquo;&lt;a href=&#34;https://doi.org/10.1109/TIFS.2026.3750688&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Differentially Private Distribution Release of Gaussian Mixture Models via KL-Divergence Minimization&lt;/a&gt;,&amp;rdquo; &lt;em&gt;&lt;a href=&#34;https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;IEEE Transactions on Information Forensics and Security&lt;/a&gt;&lt;/em&gt;, 21:9904–9919, 05 November, 2026.&lt;/p&gt;
 &lt;p&gt;Andrew Campbell, Chenyue Zhang, Hang Liu, Victor Elvira, Anna Scaglione, Sean Peisert, &amp;ldquo;&lt;a href=&#34;https://arxiv.org/abs/2609.28899&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;When Do Differentially Private Inputs Protect Graph Shift Operators?&lt;/a&gt;,&amp;rdquo; arXiv preprint	arXiv:2609.28899, 24 Sep 2026.&lt;/p&gt;
 &lt;p&gt;Andrew Campbell, Chenyue Zhang, Anna Scaglione, and Sean Peisert,
 &amp;ldquo;Differentially Private Synthetic Voltage Phasor Release via Power-Flow Propagation of Loads,&amp;rdquo; _Proceedings of the 60th &lt;a href=&#34;https://www.asilomarsscconf.org&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Asilomar Conference on Signals, Systems, and Computers&lt;/a&gt;, Monterey, CA, October 25–28, 2026.&lt;/p&gt;
@@ -1806,14 +1787,6 @@ Gene Tsudik&lt;/p&gt;
 &lt;a href=&#34;https://docs.zeek.org/en/master/about.html#history&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;additional history&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;More information is available on other Berkeley Lab R&amp;amp;D projects focusing on &lt;a href=&#34;https://secpriv.lbl.gov/projects/&#34;&gt;cybersecurity&lt;/a&gt; in general, as well as specifically on &lt;a href=&#34;https://secpriv.lbl.gov/research/research-cyberinfrastructure/&#34;&gt;cybersecurity for research cyberinfrastructure and high-performance computing&lt;/a&gt;.&lt;/p&gt;
 </description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://secpriv.lbl.gov/admin/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://secpriv.lbl.gov/admin/</guid>
-      <description></description>
     </item>
     
   </channel>
