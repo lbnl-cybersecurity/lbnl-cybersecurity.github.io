@@ -194,22 +194,22 @@
     <loc>https://secpriv.lbl.gov/research/ceds/</loc>
     <lastmod>2019-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url><url>
     <loc>https://secpriv.lbl.gov/research/nuclear-nonproliferation/</loc>
     <lastmod>2019-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://secpriv.lbl.gov/research/nuclear-security/</loc>
-    <lastmod>2019-01-01T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url><url>
     <loc>https://secpriv.lbl.gov/research/research-cyberinfrastructure/</loc>
     <lastmod>2019-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url><url>
     <loc>https://secpriv.lbl.gov/news/</loc>
     <lastmod>2019-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url><url>
     <loc>https://secpriv.lbl.gov/projects/</loc>
     <lastmod>2019-01-01T00:00:00+00:00</lastmod>
